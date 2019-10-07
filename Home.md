@@ -1,4 +1,4 @@
-Seja bem-vindo a página do aplicativo inteligente que poderá ajudar a salvar muitas vidas. O desenvolvimento dessa ferramenta solidária conta com a ajuda de voluntários, interessados em criar uma solução capaz de gerar impacto social.
+Seja bem-vindo a página do aplicativo inteligente que poderá ajudar a salvar muitas vidas. O desenvolvimento dessa ferramenta solidária, busca reunir voluntários, interessados em criar uma solução capaz de gerar impacto social.
 
 Telas principais: 
 * [Campanhas](https://github.com/DoeSanguePB/aplicativo/wiki/Campanhas)
